@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Epilogue", sans-serif;
+
+  --color-primary: #001a3a;
+  --color-secondary-container: #f85f00;
+  --color-surface: #f4faff;
+  --color-surface-muted: #e7f0f8;
+}
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(248, 95, 0, 0.08), transparent 28%),
+    linear-gradient(180deg, #f4faff 0%, #eef5fb 100%);
+  font-family: "Inter", sans-serif;
+  transition:
+    background-color 300ms ease,
+    color 300ms ease;
+}
+
+.dark body {
+  background:
+    radial-gradient(circle at top left, rgba(248, 95, 0, 0.12), transparent 30%),
+    linear-gradient(180deg, #020712 0%, #07111d 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.label-kicker {
+  font-family: "Inter", sans-serif;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.glass-panel {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+}
+
+.surface-panel {
+  border-radius: 0.4rem;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 1.5rem;
+  box-shadow: 0 24px 72px rgba(4, 18, 37, 0.08);
+  transition:
+    transform 250ms ease,
+    background-color 250ms ease,
+    box-shadow 250ms ease;
+}
+
+.dark .surface-panel {
+  background: rgba(7, 17, 29, 0.88);
+  box-shadow: 0 24px 72px rgba(0, 0, 0, 0.25);
+}
+
+.section-wrap {
+  padding: 5.5rem 1rem;
+}
+
+.ghost-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #001a3a;
+}
+
+.ghost-link::after {
+  content: "→";
+  color: #f85f00;
+}
+
+.dark .ghost-link {
+  color: #f8fafc;
+}
+
+@media (min-width: 768px) {
+  .section-wrap {
+    padding-inline: 1.5rem;
+    padding-block: 7rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

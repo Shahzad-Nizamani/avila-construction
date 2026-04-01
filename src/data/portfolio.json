@@ -1,0 +1,521 @@
+{
+  "studio": {
+    "name": "Avila General Construction",
+    "shortName": "Avila",
+    "tagline": "Blueprint-led remodeling, additions, and structural craft for Chicago homes and job sites.",
+    "founded": "1996",
+    "location": "Chicago, Illinois"
+  },
+  "navigation": {
+    "logoLabel": "Avila General Construction",
+    "menuLabel": "Open navigation",
+    "closeLabel": "Close navigation",
+    "themeLabel": "Toggle color theme",
+    "links": [
+      { "label": "Home", "href": "/" },
+      { "label": "Portfolio", "href": "/portfolio" },
+      { "label": "About", "href": "/about" },
+      { "label": "Services", "href": "/services" },
+      { "label": "Reviews", "href": "/reviews" },
+      { "label": "Contact", "href": "/contact" }
+    ],
+    "cta": { "label": "Request Estimate", "href": "/contact", "variant": "primary" }
+  },
+  "footer": {
+    "blurb": "Industrial editorial design, meticulous field execution, and transparent planning from first walkthrough to final handoff.",
+    "navigationTitle": "Navigation",
+    "socialTitle": "Connect",
+    "contactTitle": "Office",
+    "legalLinks": [
+      { "label": "Privacy", "href": "#" },
+      { "label": "Terms", "href": "#" }
+    ],
+    "copyright": "© 2026 Avila General Construction. Proudly serving Chicago and surrounding suburbs."
+  },
+  "ui": {
+    "skipToContent": "Skip to content",
+    "openLightboxLabel": "Open project details",
+    "closeLightboxLabel": "Close project details",
+    "previousLabel": "Previous project",
+    "nextLabel": "Next project",
+    "testimonialLabel": "Client review",
+    "ratingLabel": "Average rating",
+    "allCategoryLabel": "All"
+  },
+  "contact": {
+    "email": "info@avilageneralconstruction.com",
+    "phone": "17737846226",
+    "phoneDisplay": "(773) 784-6226",
+    "addressLines": ["4902 W Strong St", "Chicago, IL 60630"],
+    "hours": ["Mon - Fri | 9:00 AM - 6:00 PM", "Sat | 9:00 AM - 2:00 PM", "Sun | By appointment"],
+    "mapLabel": "Avila General Construction HQ",
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24300477.009368755!2d-110.4157125994282!3d41.9709334!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fcc241598dda7%3A0xe4a0a2703a8509d3!2sAvila%20General%20Construction!5e0!3m2!1sen!2s!4v1775042296078!5m2!1sen!2s",
+    "mapLink": "https://maps.app.goo.gl/LS3T1ZbftFdZoQxeA"
+  },
+  "socialLinks": [
+    { "label": "Email", "href": "mailto:info@avilageneralconstruction.com", "icon": "mail" },
+    { "label": "Call", "href": "tel:+17737846226", "icon": "phone" },
+    { "label": "Directions", "href": "https://maps.app.goo.gl/LS3T1ZbftFdZoQxeA", "icon": "map-pin" }
+  ],
+  "home": {
+    "seo": {
+      "title": "Avila General Construction | Chicago Remodeling and Structural Craft",
+      "description": "A motion-rich, editorial construction website for Avila General Construction featuring portfolio work, services, reviews, and contact details."
+    },
+    "hero": {
+      "eyebrow": "Chicago Blueprint Authority",
+      "title": "Build spaces with structural confidence and editorial-level finish.",
+      "description": "Avila leads remodels, additions, interiors, and field execution with premium planning, disciplined crews, and a sharp industrial aesthetic.",
+      "backgroundImage": "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1600&q=80",
+      "actions": [
+        { "label": "Start Your Project", "href": "/contact", "variant": "primary" },
+        { "label": "See Recent Work", "href": "/portfolio", "variant": "secondary" }
+      ],
+      "metrics": [
+        { "value": "29+", "label": "Years building Chicago trust", "icon": "building-2" },
+        { "value": "4.9", "label": "Average client rating", "icon": "star" },
+        { "value": "180+", "label": "Completed remodels and additions", "icon": "hammer" }
+      ]
+    },
+    "sections": {
+      "aboutPreview": {
+        "eyebrow": "About The Studio",
+        "title": "A construction team shaped like a design atelier.",
+        "description": "Our process blends field discipline with presentation polish, giving clients one crew that can think concept, coordinate trades, and deliver with care.",
+        "highlight": "Licensed, insured, and detail-obsessed since 1996.",
+        "cta": { "label": "Meet The Team", "href": "/about", "variant": "ghost" }
+      },
+      "portfolioPreview": {
+        "eyebrow": "Featured Portfolio",
+        "title": "Asymmetric project stories with real material depth.",
+        "description": "From kitchens and bath suites to structural additions, each project card carries category, location, and a richer project narrative.",
+        "cta": { "label": "Browse Full Portfolio", "href": "/portfolio", "variant": "ghost" }
+      },
+      "servicesPreview": {
+        "eyebrow": "Services",
+        "title": "Scope, pricing, process, and aftercare in one clear system.",
+        "description": "We keep decision-making easy by showing exactly what we do, how we phase it, and what clients should expect after completion.",
+        "cta": { "label": "Explore Services", "href": "/services", "variant": "ghost" }
+      },
+      "artists": {
+        "eyebrow": "Project Leads",
+        "title": "The artists behind the craft.",
+        "description": "The site keeps the requested artists data model, but frames the team the way Avila actually works: field leads, detail specialists, and finish-focused operators."
+      },
+      "testimonials": {
+        "eyebrow": "Testimonials",
+        "title": "Review experiences that feel earned, not generic.",
+        "description": "Every review includes service type, category, star rating, date, and enough detail to communicate trust at a glance.",
+        "cta": { "label": "Read Every Review", "href": "/reviews", "variant": "ghost" }
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "title": "Quick answers to planning, timing, and site flow.",
+        "description": "The accordion keeps the information compact while still offering visible motion, hover polish, and clear hierarchy."
+      },
+      "cta": {
+        "eyebrow": "Ready To Begin",
+        "title": "Bring Avila in early and build with fewer surprises.",
+        "description": "Use the prefilled email shortcut or call the office for scheduling, field questions, and estimate planning.",
+        "actions": [
+          { "label": "Email The Studio", "href": "/contact", "variant": "primary" },
+          { "label": "View Services", "href": "/services", "variant": "secondary" }
+        ]
+      }
+    }
+  },
+  "portfolioPage": {
+    "seo": {
+      "title": "Portfolio | Avila General Construction",
+      "description": "Filterable project gallery with animated cards, a motion-driven lightbox, and detailed project descriptions."
+    },
+    "intro": {
+      "eyebrow": "Portfolio",
+      "title": "Built work presented like a premium editorial spread.",
+      "description": "Filter by category, open the lightbox for deeper project detail, and scan location, scope, and material notes without leaving the page.",
+      "backgroundImage": "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1600&q=80"
+    },
+    "filtersLabel": "Project filters",
+    "allFilterLabel": "All Projects",
+    "modalDetailsLabel": "Project details"
+  },
+  "aboutPage": {
+    "seo": {
+      "title": "About | Avila General Construction",
+      "description": "Studio story, values, team profiles, and a gallery-driven look at Avila General Construction."
+    },
+    "intro": {
+      "eyebrow": "About",
+      "title": "Chicago construction with atelier energy and field rigor.",
+      "description": "The about experience pairs a dark blueprint hero with story blocks, values, team cards, and a flexible gallery pulled entirely from JSON.",
+      "backgroundImage": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=80"
+    },
+    "story": {
+      "eyebrow": "Studio Story",
+      "title": "From neighborhood contractor to trusted blueprint partner.",
+      "paragraphs": [
+        "Avila began with practical residential work and grew by earning repeat trust. The company now handles remodeling, structural adjustments, additions, and finish-heavy updates across Chicago.",
+        "Our visual language borrows from blueprints, steel, and premium editorial layouts because that matches how the team operates: measured, layered, and exact."
+      ]
+    },
+    "values": {
+      "eyebrow": "Core Values",
+      "title": "The four standards we protect on every site.",
+      "description": "Each value card is built to feel substantial, with large numbering, tonal layering, and hover states that stay elegant in both themes."
+    },
+    "team": {
+      "eyebrow": "Full Team",
+      "title": "Artists, supervisors, and finish specialists.",
+      "description": "The team section uses the requested artists structure while matching the construction brand direction from the provided design system."
+    },
+    "gallery": {
+      "eyebrow": "Studio Gallery",
+      "title": "Fragments of process, materials, and completed spaces.",
+      "description": "A staggered image grid gives the page extra motion and texture while staying JSON-driven."
+    }
+  },
+  "servicesPage": {
+    "seo": {
+      "title": "Services | Avila General Construction",
+      "description": "Detailed service cards, process timeline, pricing, features, and aftercare information for Avila General Construction."
+    },
+    "intro": {
+      "eyebrow": "Services",
+      "title": "Scope clarity, premium delivery, and no vague handoffs.",
+      "description": "Each service includes pricing guidance, features, a phased process, and aftercare notes so prospects understand the experience before they reach out.",
+      "backgroundImage": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1600&q=80"
+    },
+    "timeline": {
+      "eyebrow": "Process Timeline",
+      "title": "How Avila moves from brief to handoff.",
+      "description": "A shared motion timeline shows the pacing logic behind every service, reinforcing trust and planning discipline."
+    },
+    "aftercare": {
+      "eyebrow": "Aftercare",
+      "title": "The project ends cleanly, not abruptly.",
+      "description": "Documentation, walkthroughs, care notes, and punch-list follow-through are surfaced as part of the service rather than an afterthought."
+    },
+    "featuresLabel": "Features",
+    "processLabel": "Process"
+  },
+  "reviewsPage": {
+    "seo": {
+      "title": "Reviews | Avila General Construction",
+      "description": "A dedicated reviews page with rating summary, category filters, masonry layout, and animated load-more interactions."
+    },
+    "intro": {
+      "eyebrow": "Reviews",
+      "title": "A full review archive with real signal and visible warmth.",
+      "description": "Filter by category or service type, scan the masonry feed, and load more cards without losing the rhythm of the page.",
+      "backgroundImage": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1600&q=80"
+    },
+    "summaryLabel": "Average client rating",
+    "allFilterLabel": "All Reviews",
+    "loadMoreLabel": "Load More Reviews"
+  },
+  "contactPage": {
+    "seo": {
+      "title": "Contact | Avila General Construction",
+      "description": "Office details, hours, map information, and a customizable mailto shortcut for contacting Avila General Construction."
+    },
+    "intro": {
+      "eyebrow": "Contact",
+      "title": "Reach the team through one clean handoff.",
+      "description": "No long form. One prominent email action opens the default mail client with a subject and body template pulled from JSON.",
+      "backgroundImage": "https://images.unsplash.com/photo-1485081669829-bacb8c7bb1f3?auto=format&fit=crop&w=1600&q=80"
+    },
+    "detailsTitle": "Office Information",
+    "mapTitle": "Map And Directions",
+    "mapActionLabel": "Open In Maps",
+    "emailButtonLabel": "Send Email",
+    "emailHint": "Subject and body are generated from portfolio.json."
+  },
+  "about": {
+    "values": [
+      {
+        "id": "reliability",
+        "title": "Reliability",
+        "description": "Schedules stay visible, communication stays active, and site momentum stays protected.",
+        "icon": "shield-check"
+      },
+      {
+        "id": "craftsmanship",
+        "title": "Craftsmanship",
+        "description": "We prioritize detail reads, finish alignment, and long-term durability over rushed volume.",
+        "icon": "ruler"
+      },
+      {
+        "id": "transparency",
+        "title": "Transparency",
+        "description": "Clients see scope, pacing, and practical tradeoffs early enough to make confident decisions.",
+        "icon": "clipboard-list"
+      },
+      {
+        "id": "local-knowledge",
+        "title": "Local Knowledge",
+        "description": "Chicago conditions, neighborhood context, and field realities shape every recommendation.",
+        "icon": "map-pinned"
+      }
+    ],
+    "gallery": [
+      {
+        "id": "gallery-1",
+        "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&q=80",
+        "title": "Structural steel in morning light"
+      },
+      {
+        "id": "gallery-2",
+        "image": "https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=900&q=80",
+        "title": "Concrete and timber material study"
+      },
+      {
+        "id": "gallery-3",
+        "image": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80",
+        "title": "Field review with plans in hand"
+      },
+      {
+        "id": "gallery-4",
+        "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80",
+        "title": "Crew movement on site"
+      }
+    ]
+  },
+  "artists": [
+    {
+      "id": "marco-avila",
+      "name": "Marco Avila",
+      "role": "Founder / Lead Builder",
+      "specialty": "Structural planning and major remodel sequencing",
+      "bio": "Marco leads the blueprint-to-build rhythm of the company, balancing structural judgment with client clarity.",
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80",
+      "social": [
+        { "label": "Call Marco", "href": "tel:+17737846226", "icon": "phone" },
+        { "label": "Email Marco", "href": "mailto:info@avilageneralconstruction.com", "icon": "mail" }
+      ]
+    },
+    {
+      "id": "elena-rios",
+      "name": "Elena Rios",
+      "role": "Design Coordination Lead",
+      "specialty": "Kitchen and bath finish systems",
+      "bio": "Elena translates material boards, cabinetry logic, and fixture decisions into buildable site packages.",
+      "photo": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=80",
+      "social": [
+        { "label": "Email Elena", "href": "mailto:info@avilageneralconstruction.com", "icon": "mail" },
+        { "label": "Directions", "href": "https://maps.app.goo.gl/LS3T1ZbftFdZoQxeA", "icon": "map-pin" }
+      ]
+    },
+    {
+      "id": "jonathan-lee",
+      "name": "Jonathan Lee",
+      "role": "Field Operations Supervisor",
+      "specialty": "Crew flow, site discipline, and inspection readiness",
+      "bio": "Jonathan keeps the day-to-day site sequence sharp, clean, and inspection-aware from demo through closeout.",
+      "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=80",
+      "social": [
+        { "label": "Call Jonathan", "href": "tel:+17737846226", "icon": "phone" },
+        { "label": "Email Jonathan", "href": "mailto:info@avilageneralconstruction.com", "icon": "mail" }
+      ]
+    }
+  ],
+  "portfolioItems": [
+    {
+      "id": "sauganash-kitchen",
+      "title": "Sauganash Kitchen Remodel",
+      "category": "Kitchen",
+      "location": "Sauganash",
+      "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+      "description": "A full kitchen reset with navy millwork, brighter circulation, layered task lighting, and cleaner appliance integration.",
+      "details": ["Custom oak + painted cabinetry", "Quartz waterfall island", "Updated electrical and ventilation"]
+    },
+    {
+      "id": "lincoln-park-spa",
+      "title": "Lincoln Park Spa Suite",
+      "category": "Bathroom",
+      "location": "Lincoln Park",
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+      "description": "A calm bath suite built around slate texture, floating storage, and a cleaner wet-zone layout.",
+      "details": ["Walk-in glass enclosure", "Heated flooring", "Custom vanity and mirror lighting"]
+    },
+    {
+      "id": "wicker-park-addition",
+      "title": "Wicker Park Brick Addition",
+      "category": "Addition",
+      "location": "Wicker Park",
+      "image": "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80",
+      "description": "Rear addition work that respects the original shell while opening the family zone and adding vertical light.",
+      "details": ["Brick-matched exterior", "Expanded living footprint", "Structural beam coordination"]
+    },
+    {
+      "id": "gold-coast-penthouse",
+      "title": "Gold Coast Penthouse",
+      "category": "Full Remodel",
+      "location": "Gold Coast",
+      "image": "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80",
+      "description": "A whole-home interior renovation with custom millwork, refined lighting, and tighter spatial flow.",
+      "details": ["Wide-plank flooring", "Wall and ceiling refinements", "Bespoke built-ins"]
+    },
+    {
+      "id": "evanston-basement",
+      "title": "Evanston Basement Conversion",
+      "category": "Basement",
+      "location": "Evanston",
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+      "description": "Moisture-managed basement work turned into a warm lounge and multipurpose family space.",
+      "details": ["Waterproofing upgrade", "Integrated storage", "Flexible media wall"]
+    },
+    {
+      "id": "north-center-exterior",
+      "title": "North Center Exterior Refresh",
+      "category": "Exterior",
+      "location": "North Center",
+      "image": "https://images.unsplash.com/photo-1448630360428-65456885c650?auto=format&fit=crop&w=1200&q=80",
+      "description": "Facade cleanup, entry improvements, and trim replacement that sharpened curb presence without losing character.",
+      "details": ["Entry sequence upgrade", "Exterior repair package", "Color-balanced finish work"]
+    }
+  ],
+  "services": [
+    {
+      "id": "general-construction",
+      "name": "General Construction",
+      "price": "From $25k",
+      "summary": "Structural work, additions, framing packages, and complex coordination.",
+      "description": "For clients who need broad scope management, field sequencing, and reliable trade coordination from start to finish.",
+      "icon": "building-2",
+      "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
+      "features": ["Scope planning", "Permit coordination", "Trade sequencing", "Site supervision"],
+      "processSteps": ["Discovery walkthrough", "Estimate and phasing", "Permits and trade booking", "Field execution", "Closeout review"],
+      "aftercare": ["Final punch-list pass", "Maintenance notes", "Documentation handoff"]
+    },
+    {
+      "id": "kitchen-remodeling",
+      "name": "Kitchen Remodeling",
+      "price": "From $32k",
+      "summary": "Layouts, cabinetry, surfaces, lighting, and appliance-ready build execution.",
+      "description": "We rebuild kitchens as functional production spaces with premium finish logic and durable installation quality.",
+      "icon": "utensils-crossed",
+      "image": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80",
+      "features": ["Layout refinement", "Custom millwork", "Countertop coordination", "Lighting and finish integration"],
+      "processSteps": ["Field measure", "Design alignment", "Procurement planning", "Demo and build", "Appliance + finish finalization"],
+      "aftercare": ["Cabinet care notes", "Sealant review", "Final function walkthrough"]
+    },
+    {
+      "id": "bathroom-remodeling",
+      "name": "Bathroom Remodeling",
+      "price": "From $18k",
+      "summary": "Wet-area upgrades, tile systems, fixture packages, and durability-focused detailing.",
+      "description": "Bath projects are handled with waterproofing discipline, installation precision, and an emphasis on clean long-term use.",
+      "icon": "bath",
+      "image": "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1200&q=80",
+      "features": ["Waterproofing systems", "Tile layout planning", "Fixture installation", "Ventilation upgrades"],
+      "processSteps": ["Assessment", "Selections", "Rough-in work", "Tile and fixture install", "Punch-list and clean handoff"],
+      "aftercare": ["Tile care guide", "Ventilation recommendations", "Seal check reminder"]
+    },
+    {
+      "id": "additions",
+      "name": "Room Additions",
+      "price": "From $60k",
+      "summary": "Footprint expansion that respects the existing shell and improves usable square footage.",
+      "description": "Additions require structural confidence and old-to-new transitions that feel seamless both inside and out.",
+      "icon": "plus-square",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80",
+      "features": ["Existing conditions review", "Structural integration", "Envelope alignment", "Interior continuity"],
+      "processSteps": ["Feasibility review", "Design coordination", "Structure and envelope", "Interior build", "Final integration"],
+      "aftercare": ["Settlement review guidance", "Exterior checkups", "Seasonal maintenance notes"]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "review-1",
+      "customerName": "Marcus Henderson",
+      "serviceType": "Kitchen Remodel",
+      "category": "Kitchen",
+      "rating": 5,
+      "date": "January 2026",
+      "text": "The sequencing was exceptional. We always knew what phase was next, and the final kitchen feels far more expensive than the original budget suggested.",
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=80",
+      "location": "Lincoln Park"
+    },
+    {
+      "id": "review-2",
+      "customerName": "Elena Rodriguez",
+      "serviceType": "Basement Conversion",
+      "category": "Basement",
+      "rating": 5,
+      "date": "December 2025",
+      "text": "Reliable, clean, and unusually thoughtful about moisture management. They treated the basement as a long-term systems problem, not just a cosmetic project.",
+      "photo": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=500&q=80",
+      "location": "Evanston"
+    },
+    {
+      "id": "review-3",
+      "customerName": "Sarah Chen",
+      "serviceType": "Commercial Build-Out",
+      "category": "Commercial",
+      "rating": 5,
+      "date": "November 2025",
+      "text": "Avila finished our build-out early, communicated clearly, and kept the punch-list tiny. Rare combination of pace and care.",
+      "photo": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=500&q=80",
+      "location": "Wicker Park"
+    },
+    {
+      "id": "review-4",
+      "customerName": "David Miller",
+      "serviceType": "Bathroom Remodel",
+      "category": "Bathroom",
+      "rating": 5,
+      "date": "October 2025",
+      "text": "The tile work is dead straight, the shower detailing is flawless, and the space somehow feels both calm and durable.",
+      "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=500&q=80",
+      "location": "Gold Coast"
+    },
+    {
+      "id": "review-5",
+      "customerName": "John and Lisa K.",
+      "serviceType": "Structural Repair",
+      "category": "Structural",
+      "rating": 4,
+      "date": "September 2025",
+      "text": "We hired them for structural fixes in an older bungalow. The explanation of options was excellent and the finished work feels solid.",
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=80",
+      "location": "Oak Park"
+    },
+    {
+      "id": "review-6",
+      "customerName": "Priya Nair",
+      "serviceType": "Addition",
+      "category": "Addition",
+      "rating": 5,
+      "date": "August 2025",
+      "text": "The addition ties into the original home beautifully. Even the neighbors commented on how natural the new volume looks.",
+      "photo": "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=500&q=80",
+      "location": "North Center"
+    }
+  ],
+  "faq": [
+    {
+      "id": "faq-1",
+      "question": "How early should we reach out before a remodel or addition?",
+      "answer": "Earlier is better. Bringing Avila in during planning helps with scope alignment, scheduling realities, and identifying structural constraints before selections get too far ahead."
+    },
+    {
+      "id": "faq-2",
+      "question": "Do you handle both design coordination and build execution?",
+      "answer": "Yes. We can collaborate with existing designers or help organize selections and build priorities directly with the client."
+    },
+    {
+      "id": "faq-3",
+      "question": "Can we live in the home during the work?",
+      "answer": "Sometimes. It depends on the service, utility interruptions, and whether dust and circulation can be controlled safely."
+    },
+    {
+      "id": "faq-4",
+      "question": "What happens after the project wraps?",
+      "answer": "We close with punch-list review, care notes, and follow-up guidance so the handoff feels complete and usable."
+    }
+  ],
+  "contactEmail": {
+    "defaultSubject": "Inquiry from Website - {{studioName}}",
+    "emailBodyTemplate": "Name: [Your Name]\nService interest: [Service Interest]\nProject address: [Project Address]\nMessage: [Project Details]\n\nSent from {{studioName}} website."
+  }
+}

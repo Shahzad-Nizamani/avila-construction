@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed-variant": "#354a53",
+              "surface-container-highest": "#d7e4ec",
+              "secondary-fixed": "#ffdbcd",
+              "on-secondary-fixed-variant": "#7e2c00",
+              "surface-container-low": "#e9f6fd",
+              "surface-container": "#e3f0f8",
+              "outline-variant": "#c4c6d0",
+              "surface-container-lowest": "#ffffff",
+              "inverse-surface": "#263238",
+              "error": "#ba1a1a",
+              "surface-dim": "#cfdce4",
+              "error-container": "#ffdad6",
+              "on-tertiary-container": "#849aa5",
+              "tertiary-fixed-dim": "#b4cad6",
+              "outline": "#747780",
+              "primary-fixed-dim": "#aac8fb",
+              "primary-fixed": "#d5e3ff",
+              "on-surface": "#111d23",
+              "inverse-on-surface": "#e6f3fb",
+              "inverse-primary": "#aac8fb",
+              "surface-variant": "#d7e4ec",
+              "secondary": "#a53d00",
+              "on-secondary": "#ffffff",
+              "tertiary-fixed": "#cfe6f2",
+              "on-secondary-container": "#4e1800",
+              "on-primary-fixed-variant": "#284773",
+              "on-secondary-fixed": "#360f00",
+              "on-primary-container": "#7a98c9",
+              "on-primary-fixed": "#001b3c",
+              "background": "#f4faff",
+              "surface-tint": "#415f8d",
+              "on-tertiary-fixed": "#071e27",
+              "primary": "#001a3a",
+              "on-error-container": "#93000a",
+              "primary-container": "#0a2f5a",
+              "on-primary": "#ffffff",
+              "surface": "#f4faff",
+              "secondary-container": "#f85f00",
+              "on-surface-variant": "#43474f",
+              "secondary-fixed-dim": "#ffb597",
+              "on-error": "#ffffff",
+              "tertiary-container": "#1d323b",
+              "on-background": "#111d23",
+              "tertiary": "#061d26",
+              "on-tertiary": "#ffffff",
+              "surface-bright": "#f4faff",
+              "surface-container-high": "#ddeaf2"
+            },
+            fontFamily: {
+              "headline": ["Epilogue"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.blueprint-grain {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBBh8GO-SD6Yzwe9VSbGTVflB06kUhYV8bv7489u8yXuXsB8Pdo0BjtGZebjaTZEeq0RLmelabl7V7AnRn0BqAGVYiwE0mZh5cnzoPtm8F5xG5nG3N2dETy-Za7w0vfm4j5wzwmd7sz3ZYLGMPAZsT_SS9fBK7L2z1GLyK_0XdvYs-WYyhUwnSlogua1KQigBr_RWgzXMleJo_N995y159mbctsv3DbPNudCRhKNOAga1noHccm7zUHZ33hTGjOnZR0aJErAB7VyRo);
+    opacity: 0.03
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Header / TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/90 dark:bg-slate-950/90 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,0,0,0.08)]">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+<div class="text-lg font-black tracking-tighter text-[#0a2f5a] dark:text-white uppercase">
+                Avila General Construction
+            </div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-['Epilogue'] font-bold tracking-tight uppercase text-sm text-slate-600 dark:text-slate-400 hover:text-[#0a2f5a] transition-all duration-300" href="#">Home</a>
+<a class="font-['Epilogue'] font-bold tracking-tight uppercase text-sm text-slate-600 dark:text-slate-400 hover:text-[#0a2f5a] transition-all duration-300" href="#">Services</a>
+<a class="font-['Epilogue'] font-bold tracking-tight uppercase text-sm text-slate-600 dark:text-slate-400 hover:text-[#0a2f5a] transition-all duration-300" href="#">Projects</a>
+<a class="font-['Epilogue'] font-bold tracking-tight uppercase text-sm text-slate-600 dark:text-slate-400 hover:text-[#0a2f5a] transition-all duration-300" href="#">About Us</a>
+<a class="font-['Epilogue'] font-bold tracking-tight uppercase text-sm text-[#f85f00] border-b-2 border-[#f85f00] pb-1" href="#">Testimonials</a>
+<a class="font-['Epilogue'] font-bold tracking-tight uppercase text-sm text-slate-600 dark:text-slate-400 hover:text-[#0a2f5a] transition-all duration-300" href="#">Contact</a>
+</div>
+<button class="bg-secondary-container text-on-secondary px-6 py-3 font-headline text-sm font-bold uppercase tracking-widest active:scale-95 transform transition-transform hover:bg-secondary duration-300">
+                Get Free Quote
+            </button>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[530px] flex items-center overflow-hidden bg-primary">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-40" data-alt="Modern minimalist home architecture with high-end materials, industrial steel and warm lighting at twilight in Chicago" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHKLQ_kWUTxhotg0DNcJt-XladxkiVPoAVPuT74qm5AgSc4_RI-86Bh8IMhzlwKJGX5HLKibMVbYsaMQQz0GazdNcWkw0XLzkuIZ12aoY9ZboE-Y64cQnZZioLychYfqSdqU5Wp9dsuX676rMu6hp6Lh-BxDUTWqWxk3b-oCbaGeJH5MuKE5WHdIUjjAAVrVGz1PcD5ZPmFj6cUqD-0J-_iCi2rCHXflr7VvAAyY-BfDzMq9P3-jWSqUle553Bl0juOIGaUnZjS60"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary via-primary/80 to-transparent"></div>
+</div>
+<div class="absolute inset-0 blueprint-grain pointer-events-none"></div>
+<div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+<div class="max-w-2xl">
+<span class="inline-block bg-secondary-container text-on-secondary-container px-3 py-1 text-xs font-bold tracking-[0.2em] uppercase mb-6">Verified Reviews</span>
+<h1 class="font-headline text-5xl md:text-7xl font-black text-white leading-tight tracking-tighter mb-8">
+                        What Our <span class="text-secondary-container">Chicago</span> Clients Say
+                    </h1>
+<div class="flex items-center gap-4 text-surface-container-highest">
+<div class="flex">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-medium tracking-wide">4.9/5 Based on 200+ Remodeling Projects</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Grid -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Testimonial 1: Bento Style Large -->
+<div class="lg:col-span-2 bg-surface-container-lowest p-10 relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-8 text-8xl font-headline font-black text-primary/5 select-none">01</div>
+<div class="relative z-10">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<blockquote class="font-headline text-2xl font-bold text-primary leading-snug mb-8">
+                                "The level of precision Avila brought to our kitchen remodel was extraordinary. They managed the structural changes with such architectural integrity that it felt like the house was reborn."
+                            </blockquote>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex items-center gap-4">
+<img class="w-14 h-14 object-cover grayscale group-hover:grayscale-0 transition-all duration-500 rounded-sm" data-alt="Portrait of a satisfied middle-aged homeowner in a professional setting, warm natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_YuAt83ZEZ7bMrfUWz_qs2DB3pWyXIybIXDU_tEPGmBnNY71r3-vs4xpnw3tDJ7GEA7RqgcsAn8L3eZLI2pRc1xBVD4BHOvmsZlsfSODWXzXNXfMlmKiCcWZA3U9rA5RHiUivm6Czt7EY9qQhSW5oIe1exHqPaH1RXJjfYcx4p8S6BCtTFw59IxjBBrOKhvPCOPw8unRXUBBKXFKPF-OCxzi4MlrhEJSmKbv98mavdNTE0Kfuolfdw4R6PCyqiYkWwgs0kMOnYs8"/>
+<div>
+<p class="font-headline font-extrabold text-primary uppercase tracking-tight">Marcus Henderson</p>
+<p class="text-xs font-label uppercase tracking-widest text-on-surface-variant">Lincoln Park | Full Kitchen Remodel</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-primary p-10 text-white relative overflow-hidden">
+<div class="absolute top-0 right-0 p-8 text-8xl font-headline font-black text-white/5 select-none">02</div>
+<div class="relative z-10 flex flex-col h-full">
+<div class="mb-6 flex">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="body-lg font-medium italic mb-10 opacity-90 leading-relaxed">
+                                "Reliable, clean, and incredibly technical. They didn't just 'fix' our basement, they engineered a moisture-proof sanctuary for our family."
+                            </p>
+<div class="mt-auto">
+<p class="font-headline font-extrabold uppercase tracking-tight">Elena Rodriguez</p>
+<p class="text-xs font-label uppercase tracking-widest text-on-primary-container">Evanston | Basement Conversion</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-surface-container p-10 border-l-4 border-secondary-container">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-primary font-medium mb-8 leading-relaxed">
+                            "Finding a contractor in Chicago who respects timelines is rare. Avila finished our commercial loft build-out two days early and under budget."
+                        </p>
+<div>
+<p class="font-headline font-extrabold text-primary uppercase tracking-tight">Sarah Chen</p>
+<p class="text-xs font-label uppercase tracking-widest text-on-surface-variant">Wicker Park | Commercial Build-out</p>
+</div>
+</div>
+<!-- Testimonial 4: Image & Text Overlay -->
+<div class="relative group overflow-hidden h-[400px]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Luxury bathroom remodel with modern grey tiles, glass shower and industrial matte black fixtures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDJrOLfmaR7oZYKIuJ8pbeoU8mAV8sixW7hARISB1Lw5VkB7DPxW1_WlvidArL02lYc6lQIFXQdabe3hsA3jp2L9UQqmv0nDn-Jt8cL0k_b4AjgxK9xHP-4gx5RFGmZls2UKzmkmXxcIKz2q4slyONc6Ina2y4l8zqJsS6YnKjQP6rC3nkUc8Qrx0nPUu3IYtzMWVNSLWu4-rahQWPauwHK8twidTBC-8aMBZXYRp2CoViNMhCvoW-nUc7AuQa3pVmUi8cWV-o8qA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 text-white">
+<div class="flex mb-4">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star_rate</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star_rate</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star_rate</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star_rate</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star_rate</span>
+</div>
+<p class="text-lg font-bold mb-4">"Pure craftsmanship. The bathroom tile work is flawless."</p>
+<p class="font-headline font-extrabold uppercase tracking-tighter text-sm">David Miller | Bathroom Remodel</p>
+</div>
+</div>
+<!-- Testimonial 5 -->
+<div class="bg-surface-container-highest p-10 flex flex-col justify-between">
+<div>
+<div class="mb-6 flex gap-1">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-primary/80 font-medium mb-6">
+                                "We had complex structural issues in our 1920s bungalow. Avila diagnosed the problems quickly and provided a clear blueprint for the fix."
+                            </p>
+</div>
+<div>
+<p class="font-headline font-extrabold text-primary uppercase tracking-tight">John &amp; Lisa K.</p>
+<p class="text-xs font-label uppercase tracking-widest text-on-surface-variant">Oak Park | Structural Repair</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-32 relative bg-primary-container overflow-hidden">
+<div class="absolute inset-0 blueprint-grain"></div>
+<div class="max-w-7xl mx-auto px-8 relative z-10 text-center">
+<h2 class="font-headline text-4xl md:text-6xl font-black text-white tracking-tighter mb-8 leading-tight">
+                    Ready to Start Your Project?
+                </h2>
+<p class="text-surface-container-highest text-xl max-w-2xl mx-auto mb-12 font-medium opacity-80">
+                    Join our list of satisfied Chicago homeowners. Get a professional consultation and a transparent, detailed quote for your next build.
+                </p>
+<div class="flex flex-col sm:flex-row gap-6 justify-center">
+<button class="bg-secondary-container text-on-secondary px-10 py-5 font-headline font-bold uppercase tracking-widest hover:bg-secondary transition-colors duration-300">
+                        Get Your Free Quote
+                    </button>
+<button class="bg-white/10 backdrop-blur-md text-white border border-white/20 px-10 py-5 font-headline font-bold uppercase tracking-widest hover:bg-white/20 transition-colors duration-300">
+                        View Our Portfolio
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-100 dark:bg-slate-900 w-full pt-20 pb-10">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-1">
+<div class="text-xl font-black text-[#0a2f5a] dark:text-white mb-6 uppercase">
+                    Avila
+                </div>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                    Excellence in construction and remodeling for Chicago's finest homes and businesses since 2010.
+                </p>
+</div>
+<div>
+<h4 class="font-headline text-xs font-black uppercase tracking-widest text-primary mb-6">Navigation</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-600 dark:text-slate-400 text-sm font-['Inter'] tracking-wide hover:underline decoration-[#f85f00] decoration-2 underline-offset-4" href="#">Home</a></li>
+<li><a class="text-slate-600 dark:text-slate-400 text-sm font-['Inter'] tracking-wide hover:underline decoration-[#f85f00] decoration-2 underline-offset-4" href="#">Services</a></li>
+<li><a class="text-slate-600 dark:text-slate-400 text-sm font-['Inter'] tracking-wide hover:underline decoration-[#f85f00] decoration-2 underline-offset-4" href="#">Projects</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline text-xs font-black uppercase tracking-widest text-primary mb-6">Company</h4>
+<ul class="space-y-4">
+<li><a class="text-[#f85f00] text-sm font-['Inter'] tracking-wide" href="#">Testimonials</a></li>
+<li><a class="text-slate-600 dark:text-slate-400 text-sm font-['Inter'] tracking-wide hover:underline decoration-[#f85f00] decoration-2 underline-offset-4" href="#">About Us</a></li>
+<li><a class="text-slate-600 dark:text-slate-400 text-sm font-['Inter'] tracking-wide hover:underline decoration-[#f85f00] decoration-2 underline-offset-4" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline text-xs font-black uppercase tracking-widest text-primary mb-6">Legal</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-600 dark:text-slate-400 text-sm font-['Inter'] tracking-wide hover:underline decoration-[#f85f00] decoration-2 underline-offset-4" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8">
+<div class="bg-slate-200 dark:bg-slate-800 h-px w-full my-8 opacity-20"></div>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-['Inter'] tracking-wide text-center">
+                © 2024 Avila General Construction. Proudly Serving Chicago and Surrounding Suburbs.
+            </p>
+</div>
+</footer>
+</body></html>
